@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" role="img" aria-labelledby="title">
+  <title id="title">Fluffy gray cat Luna</title>
+  <ellipse cx="180" cy="246" rx="85" ry="10" fill="#bcb5c3" opacity=".38"/>
+  <path d="m112 112 7-81 63 48 58-48 9 81" fill="#8b8798"/>
+  <path d="m130 79-2-29 34 26m55 0 33-26-2 29" fill="#d9a6a2"/>
+  <path d="M107 126c0-48 31-73 73-73s73 25 73 73v62c0 34-28 48-73 48s-73-14-73-48v-62Z" fill="#a9a4b1"/>
+  <path d="M130 151c12-13 32-13 44 0m12 0c12-13 32-13 44 0" fill="none" stroke="#686878" stroke-linecap="round" stroke-width="5"/>
+  <ellipse cx="151" cy="160" rx="8" ry="9" fill="#7fa36f"/><ellipse cx="209" cy="160" rx="8" ry="9" fill="#7fa36f"/>
+  <ellipse cx="151" cy="160" rx="2.5" ry="6" fill="#30323b"/><ellipse cx="209" cy="160" rx="2.5" ry="6" fill="#30323b"/>
+  <path d="M172 178c4-7 12-7 16 0-2 6-6 9-8 9s-6-3-8-9Z" fill="#d58d91"/>
+  <path d="M180 187v7m0 0c-7 8-17 8-23 2m23-2c7 8 17 8 23 2" fill="none" stroke="#6b6674" stroke-linecap="round" stroke-width="3"/>
+  <path d="M137 181 94 174m46 24-48 4m131-21 43-7m-46 24 48 4" stroke="#efedf0" stroke-linecap="round" stroke-width="2"/>
+  <path d="M124 213c-18 16-13 31 9 31h94c22 0 27-15 9-31" fill="#a9a4b1"/>
+  <path d="M132 229c17 12 79 12 96 0" fill="none" stroke="#d4c6df" stroke-linecap="round" stroke-width="8"/>
+  <circle cx="180" cy="237" r="5" fill="#f0c77e"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" role="img" aria-labelledby="title">
+  <title id="title">Cream-colored rabbit Peanut</title>
+  <ellipse cx="183" cy="246" rx="80" ry="10" fill="#b7c0a9" opacity=".45"/>
+  <path d="M148 105c-24-45-21-99-2-103 20-4 38 51 39 96l-37 7Zm55-4c-2-47 13-100 33-97 19 3 19 58-1 103l-32-6Z" fill="#f1dfbd"/>
+  <path d="M153 99c-13-31-14-63-5-67 10-3 22 33 23 64l-18 3Zm47-2c2-31 11-67 22-64 9 2 7 34-5 66l-17-2Z" fill="#e9b9ae"/>
+  <path d="M118 159c0-43 28-68 65-68s65 25 65 68v48c0 28-27 39-65 39s-65-11-65-39v-48Z" fill="#f3e8d2"/>
+  <ellipse cx="155" cy="161" rx="5" ry="7" fill="#465447"/><ellipse cx="209" cy="161" rx="5" ry="7" fill="#465447"/>
+  <ellipse cx="140" cy="179" rx="11" ry="6" fill="#e6aaa0" opacity=".55"/><ellipse cx="224" cy="179" rx="11" ry="6" fill="#e6aaa0" opacity=".55"/>
+  <path d="M174 180c4-7 12-7 16 0-2 6-6 9-8 9s-6-3-8-9Z" fill="#d58d91"/>
+  <path d="M182 188v7m0 0c-6 7-15 7-20 1m20-1c6 7 15 7 20 1" fill="none" stroke="#8d7663" stroke-linecap="round" stroke-width="3"/>
+  <path d="M124 218c-22-9-30 9-16 19 10 8 38 8 51 2m79-21c22-9 30 9 16 19-10 8-38 8-51 2" fill="#f3e8d2"/>
+  <path d="M112 218c-8-4-14-1-14 5s6 9 14 8m132-13c8-4 14-1 14 5s-6 9-14 8" fill="#f3e8d2"/>
+  <path d="M135 222c20 8 73 8 94 0" fill="none" stroke="#86a777" stroke-linecap="round" stroke-width="8"/>
+  <circle cx="182" cy="229" r="5" fill="#f0c77e"/>
+  <path d="M91 240c-8-16-3-23 3-27 3 9 10 12 12 21m160 6c8-16 3-23-3-27-3 9-10 12-12 21" fill="none" stroke="#87aa77" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="99" cy="208" r="5" fill="#e88973"/><circle cx="261" cy="208" r="5" fill="#e88973"/>
+</svg>
