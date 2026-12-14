@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 430" role="img" aria-labelledby="title">
+  <title id="title">Happy golden puppy</title>
+  <ellipse cx="231" cy="391" rx="125" ry="17" fill="#d9bd9d" opacity=".42"/>
+  <path d="M139 203c-28-39-29-93-5-111 24-18 58 11 67 51l-62 60Zm177 0c28-39 29-93 5-111-24-18-58 11-67 51l62 60Z" fill="#b96f42"/>
+  <path d="M152 192c-15-26-18-60-6-69 12-9 31 16 35 42l-29 27Zm151 0c15-26 18-60 6-69-12-9-31 16-35 42l29 27Z" fill="#e9a365"/>
+  <path d="M163 131c15-29 43-45 74-45s59 16 74 45l16 114c4 76-32 119-90 119s-94-43-90-119l16-114Z" fill="#e9ad68"/>
+  <path d="M155 227c17-30 41-43 82-43s65 13 82 43c9 17 10 54-3 72-16 22-49 37-79 37s-63-15-79-37c-13-18-12-55-3-72Z" fill="#f3cf96"/>
+  <path d="M176 194c12-12 30-12 42 0" fill="none" stroke="#75452f" stroke-linecap="round" stroke-width="8"/>
+  <path d="M250 194c12-12 30-12 42 0" fill="none" stroke="#75452f" stroke-linecap="round" stroke-width="8"/>
+  <ellipse cx="198" cy="215" rx="7" ry="10" fill="#263b32"/>
+  <ellipse cx="269" cy="215" rx="7" ry="10" fill="#263b32"/>
+  <ellipse cx="183" cy="239" rx="14" ry="8" fill="#e99b86" opacity=".6"/>
+  <ellipse cx="285" cy="239" rx="14" ry="8" fill="#e99b86" opacity=".6"/>
+  <path d="M219 252c6-11 20-11 26 0-3 10-10 15-13 15s-10-5-13-15Z" fill="#50342a"/>
+  <path d="M232 265v10m0 0c-10 13-27 12-34 2m34-2c10 13 27 12 34 2" fill="none" stroke="#794936" stroke-linecap="round" stroke-width="4"/>
+  <path d="M173 320c-20 21-23 51-6 69h54l9-35m57-34c20 21 23 51 6 69h-54l-9-35" fill="#e9ad68"/>
+  <path d="M198 349c22 15 46 15 68 0" fill="none" stroke="#fff1d8" stroke-linecap="round" stroke-width="8"/>
+  <path d="M183 382h39m39 0h39" stroke="#b96f42" stroke-linecap="round" stroke-width="12"/>
+  <path d="M193 351c13 11 65 11 78 0" fill="none" stroke="#548765" stroke-linecap="round" stroke-width="11"/>
+  <circle cx="231" cy="361" r="8" fill="#f0c77e"/>
+</svg>

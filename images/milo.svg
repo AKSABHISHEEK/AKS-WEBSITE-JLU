@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" role="img" aria-labelledby="title">
+  <title id="title">Brown and white dog Milo</title>
+  <ellipse cx="181" cy="246" rx="91" ry="11" fill="#d7bda8" opacity=".48"/>
+  <path d="M112 99c-31-30-29-72-9-78 24-7 49 24 48 60l-39 18Zm137 0c31-30 29-72 9-78-24-7-49 24-48 60l39 18Z" fill="#8f563e"/>
+  <path d="M127 99c8-13 27-22 52-22s44 9 52 22l20 86c8 37-21 56-72 56s-80-19-72-56l20-86Z" fill="#b77c58"/>
+  <path d="M167 83c-10 25-11 53-11 83 0 27 4 48 23 48s23-21 23-48c0-30-1-58-11-83h-24Z" fill="#fff1dc"/>
+  <ellipse cx="153" cy="137" rx="5" ry="7" fill="#27382f"/><ellipse cx="207" cy="137" rx="5" ry="7" fill="#27382f"/>
+  <path d="M170 164c5-9 15-9 20 0-2 8-8 12-10 12s-8-4-10-12Z" fill="#4a332b"/>
+  <path d="M180 175v8m0 0c-8 10-19 9-25 2m25-2c8 10 19 9 25 2" fill="none" stroke="#744d3c" stroke-linecap="round" stroke-width="3"/>
+  <path d="M117 178c-19 13-20 35-5 54h52l8-40m47-14c19 13 20 35 5 54h-52l-8-40" fill="#b77c58"/>
+  <path d="M132 229h34m28 0h34" stroke="#8f563e" stroke-linecap="round" stroke-width="10"/>
+  <path d="M139 188c12 10 70 10 82 0" fill="none" stroke="#548765" stroke-linecap="round" stroke-width="9"/>
+  <circle cx="180" cy="196" r="6" fill="#f0c77e"/>
+</svg>
